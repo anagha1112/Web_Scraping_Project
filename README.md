@@ -67,7 +67,7 @@ To run this script on your local machine, follow these steps:
 4.  **Run the Notebook:**
     Launch Jupyter Notebook and open the `.ipynb` file.
     ```bash
-    jupyter notebook Team_B__WebScraping (1).ipynb
+    jupyter notebook Cars24_WebScraping.ipynb
     ```
     *Note: The notebook was originally run in an environment like Google Colab, which uses `!apt-get` to install Chromium drivers. On a local machine, `webdriver-manager` should handle the driver setup automatically.*
 
